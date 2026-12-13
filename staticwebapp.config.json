@@ -1,0 +1,9 @@
+﻿{
+  "routes": [
+    {
+      "route": "/",
+      "redirect": "/html/index.html",
+      "statusCode": 302
+    }
+  ]
+}
